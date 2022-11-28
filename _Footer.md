@@ -1,1 +1,0 @@
-The math of the dynamic collision shown by hand, by me.
